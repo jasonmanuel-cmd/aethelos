@@ -34,9 +34,9 @@
     "autoprefixer": "^10.4.17",
     "@tailwindcss/forms": "^0.5.7",
     "@tailwindcss/typography": "^0.5.10",
-    "eslint": "^8.56.0",
-    "eslint-config-next": "^14.1.0",
-    "@typescript-eslint/eslint-plugin": "^6.19.0",
-    "@typescript-eslint/parser": "^6.19.0"
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.1",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0"
   }
 }
